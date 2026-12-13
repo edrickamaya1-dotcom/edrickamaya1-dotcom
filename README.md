@@ -5,7 +5,7 @@ en ITCA-FEPADE y trabajo sobre todo con JavaScript: React en el frontend y Node.
 
 Busco mi primer trabajo como desarrollador junior, de preferencia remoto.
 
-[LinkedIn](https://linkedin.com/in/edrick-xavier-amaya-iraheta-5758aa3a1) · edrickamaya1@gmail.com · Español nativo, inglés B2, italiano B1
+[CV web](https://edrick-cv.vercel.app) · [LinkedIn](https://linkedin.com/in/edrick-xavier-amaya-iraheta-5758aa3a1) · edrickamaya1@gmail.com · Español nativo, inglés B2, italiano B1
 
 ### Proyectos
 
